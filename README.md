@@ -16,7 +16,7 @@ executed Jupyter notebooks covering **exploratory data analysis (EDA)**, data cl
 cross-validation, evaluation metrics, plots and model interpretation.
 
 > Practice work by **Rishabh Aryan**, written after the IIT Ropar guest lectures in the **6-Month Industrial Training & Certification Program in Artificial Intelligence and Machine Learning**, jointly offered by [IIT Ropar](https://www.iitrpr.ac.in/) and [NIELIT Ropar](https://www.nielit.gov.in/ropar/), under MeitY, Govt. of India.
-> Next parts: [Machine Learning Part 2 — computer vision with YOLO11](https://github.com/Rishabh-bgp/machine-learning-part-2) · [Machine Learning Part 3 — road damage detection with YOLO11](https://github.com/Rishabh-bgp/machine-learning-part-3) · [Responsible AI on UCI Adult — fairness & explainability audit](https://github.com/Rishabh-bgp/responsible-ai-uci-adult).
+> Next parts: [Machine Learning Part 2 — computer vision with YOLO11](https://github.com/Rishabh-bgp/machine-learning-part-2) · [Machine Learning Part 3 — road damage detection with YOLO11](https://github.com/Rishabh-bgp/machine-learning-part-3) · [Responsible AI on UCI Adult — fairness & explainability audit](https://github.com/Rishabh-bgp/responsible-ai-uci-adult) · [Brain tumour MRI classification — leakage-aware EfficientNet-B0 with XAI](https://github.com/Rishabh-bgp/brain-tumor-mri-classification).
 
 ---
 
@@ -96,6 +96,7 @@ Code and documentation: MIT © 2026 Rishabh Aryan. Data licences: see [docs/data
 | [Agentic-Engineering-Ebook](https://github.com/Rishabh-bgp/Agentic-Engineering-Ebook) | Agentic Engineering is a practical notebook-book on specifying, generating, verifying, and refining multi-tenant… | — |
 | [beed-ml-study](https://github.com/Rishabh-bgp/beed-ml-study) | Provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset — IIT… | — |
 | [boston-house-price-prediction](https://github.com/Rishabh-bgp/boston-house-price-prediction) | Boston house price prediction with machine learning: scikit-learn gradient boosting, repeated K-fold CV, race… | [open](https://rishabh-bgp.github.io/boston-house-price-prediction/) |
+| [brain-tumor-mri-classification](https://github.com/Rishabh-bgp/brain-tumor-mri-classification) | Brain tumour MRI classification: duplicate audit, leakage-aware EfficientNet-B0, calibration, five XAI methods, white paper and in-browser demo | [▶ open](https://rishabh-bgp.github.io/brain-tumor-mri-classification/) |
 | [Brain-Computer-Interfaces-and-Cognitive-Computing-An-Introduction](https://github.com/Rishabh-bgp/Brain-Computer-Interfaces-and-Cognitive-Computing-An-Introduction) | Brain–computer interfaces (BCIs) link neural activity to external devices, translating brain signals via algorithms… | — |
 | [building-a-virtual-cell-in-python](https://github.com/Rishabh-bgp/building-a-virtual-cell-in-python) | A cell has a normal gene-activity pattern. Knock out one gene and that pattern changes. This project trains a small… | — |
 | [california-house-price-prediction](https://github.com/Rishabh-bgp/california-house-price-prediction) | California house price prediction with machine learning: scikit-learn gradient boosting, repeated K-fold and spatial… | [open](https://rishabh-bgp.github.io/california-house-price-prediction/) |
