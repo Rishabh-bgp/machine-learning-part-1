@@ -88,6 +88,8 @@ docs/        data, methodology, results, reproducing, FAQ
 ## ⚖️ Licence
 Code and documentation: MIT © 2026 Rishabh Aryan. Data licences: see [docs/data.md](docs/data.md).
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 ## 🔗 Other repositories by Rishabh Aryan
 
 | Repository | Description | Live |
